@@ -21,7 +21,7 @@ Preparar manualmente un reporte diario implica localizar datos en varias pestañ
 | Avance | Metros perforados, ROP y profundidad actual |
 | Últimos 3 metros | Intervalo y minutos |
 | Desviaciones | 3 estaciones más recientes en profundidad |
-| Operación | PSB, GPM, EPM, RPM, torque y presión |
+| Condiciones operativas | PSB, GPM, EPM, RPM, torque y presión |
 
 ## 🧰 Herramientas
 Claude (IA) · Python · openpyxl · reportlab · Google Colab 
@@ -35,13 +35,13 @@ Claude (IA) · Python · openpyxl · reportlab · Google Colab
 ![Ejemplo del reporte](reporte.png)
 
 ## 👤 Mi participación
-**El código se desarrolló con apoyo de Claude.**
+**El código se desarrolló en Claude.**
 
-- 1. Estructuré y definí los requisitos.
-- 2. Ejecuté la solución en Colab.
-- 3. Revisé fórmulas y resultados consistentes.
-- 4. Solicité mejoras de formato y distribución.
-- 5. Aprobé.
+- Estructuré y definí los requisitos.
+- Ejecuté la solución en Colab.
+- Revisé fórmulas y resultados consistentes.
+- Solicité mejoras de formato y distribución.
+- Aprobé.
   
 ## ⚠️ Alcance y limitaciones
 - El reporte se ejecuta en 5 segundos.
